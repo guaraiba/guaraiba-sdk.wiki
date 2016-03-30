@@ -1,4 +1,4 @@
-### Install globally modules **guaraiba**, **qooxdoo** and **jake**.
+### Install globally modules `guaraiba`, `qooxdoo` and `jake`:
 
 **Install modules from GitLab repository of [Universidad de las Ciencias Informáticas](https://codecomunidades.prod.uci.cu).**
 
