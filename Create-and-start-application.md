@@ -9,8 +9,8 @@
     **Quiet mode:**
     
     ```shell
-    guaraiba new-app name=myproyect namespace=myproyect.test
-    guaraiba new-app n=myproyect ns=myproyect.test
+    guaraiba new-app name=myapp namespace=myapp.test
+    guaraiba new-app n=myapp ns=myapp.test
     ```
 
 3.  The created application implements the data model on a SQLite database so you should install globally
