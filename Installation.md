@@ -18,4 +18,4 @@ npm install -g jake
 
 ### See also:
 
-* [Generate new guaraiba server application](Generate new guaraiba server application).
+* [Create and start application](Create and start application).
