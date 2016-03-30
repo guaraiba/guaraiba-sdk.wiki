@@ -22,6 +22,7 @@ compilation and documentation of applications under the paradigm of object-orien
 * It allows configuration of cross-domain access.
 
 ### Requirements:
+* NodeJS v4.x.
 * G++ Compiler to install **java** module.
 * Java JRE o JDK to install **java** module.
 
