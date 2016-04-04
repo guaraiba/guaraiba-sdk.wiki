@@ -69,6 +69,6 @@ qx.Class.define("myproject.test.models.People", {
 
 ### See also:
 * [Controllers](Controllers)
-* [Views](Views)
+* Template engines reference [ejs](http://ejs.co), [handlebars](http://handlebarsjs.com), [jade](http://jade-lang.com/reference) and [jasper report](https://en.wikipedia.org/wiki/JasperReports).
 * [Routes](Routes)
 * [Models](Models)
