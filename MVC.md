@@ -12,7 +12,7 @@ qx.Class.define("myapp.test.controllers.Demos", {
   
     members: {
         indexAction: function (request, response, params) {
-            var data = [2, 4, 6, 8, 10];
+            var data = {framework: 'Guaraiba', version: '1.0.0'};
 
             this.respond(data);
         },
@@ -32,6 +32,14 @@ Where:
 * **controller-name** is name of controller class without namespace. (Ex: **Demos**)
 * **action-name** is the name of action method. (Ex: **index**) 
 * **engine** is the template type. (Ex: **ejs**, **hs**, **jade** or **jrxml**)
+
+Example: resource/**myapp/test**/views/**Demos**/**index**.html.**ejs**.
+
+```html
+<h2>Hellow Word</h2>
+<hr>
+<p>Wellcome to first application of <%= framework %> version <%= version %></p>
+```
 
 ### Models:
 
