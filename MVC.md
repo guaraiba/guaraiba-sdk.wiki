@@ -54,9 +54,7 @@ qx.Class.define("myproject.test.models.People", {
             check: guaraiba.orm.DBSchema.Integer,
             nullable: false
         }
-    },
-
-    members: {}
+    }
 });
 ```
 
