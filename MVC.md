@@ -22,6 +22,8 @@ qx.Class.define("myapp.test.controllers.Demos", {
 
 ### Views:
 
+Are templates written in any of fallowing formats [ejs](http://ejs.co), [handlebars](http://handlebarsjs.com), [jade](http://jade-lang.com/reference) and [jasper report](https://en.wikipedia.org/wiki/JasperReports).
+
 ### Models:
 
 ### See also:
