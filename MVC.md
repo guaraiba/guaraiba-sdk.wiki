@@ -22,7 +22,16 @@ qx.Class.define("myapp.test.controllers.Demos", {
 
 ### Views:
 
-Are templates written in any of fallowing formats [ejs](http://ejs.co), [handlebars](http://handlebarsjs.com), [jade](http://jade-lang.com/reference) and [jasper report](https://en.wikipedia.org/wiki/JasperReports).
+Are templates written in any of fallowing formats [ejs](http://ejs.co), [handlebars](http://handlebarsjs.com), [jade](http://jade-lang.com/reference) and [jasper report](https://en.wikipedia.org/wiki/JasperReports). All template are locate in:
+
+resource/**app-namespace**/views/**controller-name**/**action-name**.html.**engine**.
+
+Where:
+
+* **app-namespace** is a application namespace. (Ex: **myapp/test**)
+* **controller-name** is name of controller class without namespace. (Ex: **Demos**)
+* **action-name** is the name of action method. (Ex: **index**) 
+* **engine** is the template type. (Ex: **ejs**, **hs**, **jade** or **jrxml**)
 
 ### Models:
 
