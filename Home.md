@@ -29,3 +29,4 @@ compilation and documentation of applications under the paradigm of object-orien
 ### User guides:
 * [Installation](Installation)
 * [Create and start application](Create and start application)
+* [Model-View-Controller](MVC)
