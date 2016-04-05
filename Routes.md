@@ -1,5 +1,7 @@
 The routes are define in the singleton [class](http://manual.qooxdoo.org/current/pages/core/oo_introduction.html#classes) **Router** that [inherit](http://manual.qooxdoo.org/current/pages/core/oo_introduction.html#inheritance) from [guaraiba.routes.Router](http://yoandrypa.github.io/guaraiba/api/#guaraiba.routes.Router).
 
+Example:
+
 ```javascript
 /**
  * Singleton instance class for define any route for application action.
