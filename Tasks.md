@@ -1,0 +1,1 @@
+The guaraiba applications has command tasks that allow automate some process during self development. You can see the tasks list run the command `jake` in the project root.
