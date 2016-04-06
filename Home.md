@@ -32,4 +32,4 @@ compilation and documentation of applications under the paradigm of object-orien
 * [Model-View-Controller](MVC)
 
 ### See also:
-* [API](http://yoandrypa.github.io/guaraiba/api)
+* [API Documentation](http://yoandrypa.github.io/guaraiba/api)
