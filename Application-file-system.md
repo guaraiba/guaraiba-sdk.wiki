@@ -1,0 +1,1 @@
+![guaraiba-app-file-system](images/guaraiba-app-file-system.png)
