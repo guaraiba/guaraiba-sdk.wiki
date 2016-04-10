@@ -69,4 +69,3 @@
 
 ### See also:
 * [Application file system](Application file system)
-* [Model-View-Controller](MVC)
