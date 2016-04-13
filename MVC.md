@@ -7,7 +7,7 @@ Are [classes](http://manual.qooxdoo.org/current/pages/core/oo_introduction.html#
 **Example**: _**Index**_ action of _**Demos**_ controller in _**myapp/test/controllers/Demos.js**_ file.
 
 ```javascript
-qx.Class.define("myapp.test.controllers.Demos", {
+qx.Class.define("myapp.controllers.Demos", {
     extend: guaraiba.Controller,
   
     members: {
@@ -48,7 +48,7 @@ Are [classes](http://manual.qooxdoo.org/current/pages/core/oo_introduction.html#
 **Example**: _**People**_ record in _**myapp/test/models/People.js**_ file.
 
 ```javascript
-qx.Class.define("myproject.test.models.People", {
+qx.Class.define("myapp.models.People", {
     extend: guaraiba.orm.Record,
     include: [guaraiba.orm.MTimestampRecord],
 
