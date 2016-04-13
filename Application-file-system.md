@@ -2,18 +2,18 @@ All application class are in **source/class** directory and under application na
 
 ![guaraiba-app-file-system](images/guaraiba-app-file-system.png)
 
-### File: source/class/myapp/Application.js
+### File: `source/class/myapp/Application.js`
 
 This file contains the [Application](Class Application) class that inherit from [guaraiba.Application](http://yoandrypa.github.io/guaraiba/api/#guaraiba.Application). Which is the entry point of the Web application and is directly related to instances of classes [Configuration](Class Configuration) and [Router](Class Router).
 
-### File: source/class/myapp/Configuration.js
+### File: `source/class/myapp/Configuration.js`
 
 This file contain the [Configuration](Class Configuration) class that inherit from [guaraiba.Configuration](http://yoandrypa.github.io/guaraiba/api/#guaraiba.Configuration).
 
-### File: source/class/myapp/Router.js
+### File: `source/class/myapp/Router.js`
 
 This file contain the [Router](Class Router) class that inherit from [guaraiba.Router](http://yoandrypa.github.io/guaraiba/api/#guaraiba.Router).
 
-### File: source/class/myapp/schemas/Default.js
+### File: `source/class/myapp/schemas/Default.js`
 
 This file contain the [Default Database Schema](Class Database Schema) class that inherit from [guaraiba.orm.DBSchema](http://yoandrypa.github.io/guaraiba/api/#guaraiba.orm.DBSchema).
