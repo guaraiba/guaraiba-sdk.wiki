@@ -4,7 +4,7 @@ This framework allows create web applications under the "**Model View Controller
 
 Are [classes](http://manual.qooxdoo.org/current/pages/core/oo_introduction.html#classes) that [inherit](http://manual.qooxdoo.org/current/pages/core/oo_introduction.html#inheritance) from `guaraiba.Controller` and contain all action methods.
 
-**Example**: _**Index**_ action of _**Demos**_ controller in _**myapp/test/controllers/Demos.js**_ file.
+**Example**: _**Index**_ action of _**Demos**_ controller in _**myapp/controllers/Demos.js**_ file.
 
 ```javascript
 qx.Class.define("myapp.controllers.Demos", {
@@ -28,12 +28,12 @@ resource/**app-namespace**/views/**controller-name**/**action-name**.html.**engi
 
 Where:
 
-* **app-namespace** is a application namespace. (Ex: **myapp/test**)
+* **app-namespace** is a application namespace. (Ex: **myapp**)
 * **controller-name** is name of controller class without namespace. (Ex: **Demos**)
 * **action-name** is the name of action method. (Ex: **index**) 
 * **engine** is the template type. (Ex: **ejs**, **hs**, **jade** or **jrxml**)
 
-Example: resource/**myapp/test**/views/**Demos**/**index**.html.**ejs**.
+Example: resource/**myapp**/views/**Demos**/**index**.html.**ejs**.
 
 ```html
 <h2>Hellow Word</h2>
@@ -45,7 +45,7 @@ Example: resource/**myapp/test**/views/**Demos**/**index**.html.**ejs**.
 
 Are [classes](http://manual.qooxdoo.org/current/pages/core/oo_introduction.html#classes) that [inherit](http://manual.qooxdoo.org/current/pages/core/oo_introduction.html#inheritance) from `guaraiba.orm.Record` and contain one property for each field existing on relation table.
 
-**Example**: _**People**_ record in _**myapp/test/models/People.js**_ file.
+**Example**: _**People**_ record in _**myapp/models/People.js**_ file.
 
 ```javascript
 qx.Class.define("myapp.models.People", {
