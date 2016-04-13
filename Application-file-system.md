@@ -8,7 +8,7 @@ This file contains the [Application](Class Application) class that inherit from 
 
 ### File: `class/myapp/Configuration.js`
 
-This file contain the [Configuration](Class Configuration) class that inherit from [guaraiba.Configuration](http://yoandrypa.github.io/guaraiba/api/#guaraiba.Configuration).
+This file contain the [Configuration](Class Configuration) class that inherit from [guaraiba.Configuration](http://yoandrypa.github.io/guaraiba/api/#guaraiba.Configuration). In this class are set the application settings and are registered database schemas.
 
 ### File: `class/myapp/Router.js`
 
