@@ -12,7 +12,7 @@ This file contain the [Configuration](Class Configuration) class that inherit fr
 
 ### File: `class/myapp/Router.js`
 
-This file contain the [Router](Class Router) class that inherit from [guaraiba.Router](http://yoandrypa.github.io/guaraiba/api/#guaraiba.Router).
+This file contain the [Router](Class Router) class that inherit from [guaraiba.Router](http://yoandrypa.github.io/guaraiba/api/#guaraiba.Router). In this class are connected a URL path with each controller action.
 
 ### File: `class/myapp/schemas/Default.js`
 
