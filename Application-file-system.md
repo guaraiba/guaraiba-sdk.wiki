@@ -31,4 +31,7 @@ This directory contain all [controllers](Class Controller) classes that inherit 
 
 This directory contain all [records](Class Record) classes that inherit from [guaraiba.orm.Record](http://yoandrypa.github.io/guaraiba/api/#guaraiba.orm.Record).
 
+### Directory: `class/myapp/helpers`
+
+This directory contain all [helpers](Mixin Helpers) classes that inherit from [guaraiba.orm.Record](http://yoandrypa.github.io/guaraiba/api/#guaraiba.orm.Record).
 
