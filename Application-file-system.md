@@ -14,9 +14,9 @@ This file contain the [Configuration](Class Configuration) class that inherit fr
 
 This file contain the [Router](Class Router) class that inherit from [guaraiba.Router](http://yoandrypa.github.io/guaraiba/api/#guaraiba.Router). In this class are connected a URL path with each controller action.
 
-### File: `class/myapp/schemas/Default.js`
+### Directory: `class/myapp/schemas`
 
-This file contain the [Default Database Schema](Class Database Schema) class that inherit from [guaraiba.orm.DBSchema](http://yoandrypa.github.io/guaraiba/api/#guaraiba.orm.DBSchema).
+This directory contain all [database schema](Class DBSchema) class that inherit from [guaraiba.orm.DBSchema](http://yoandrypa.github.io/guaraiba/api/#guaraiba.orm.DBSchema).
 
 ### Directory: `class/myapp/controllers`
 
