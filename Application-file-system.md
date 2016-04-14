@@ -22,8 +22,8 @@ This directory contain all [database schema](Class DBSchema) class that inherit 
 
 This directory contain all [controllers](Class Controller) classes that inherit from one of following class: 
 
-* [guaraiba.Controller](http://yoandrypa.github.io/guaraiba/api/#guaraiba.Configuration)
-* [guaraiba.controllers.Controller](http://yoandrypa.github.io/guaraiba/api/#guaraiba.controllers.RestModelController)
+* [guaraiba.Controller](http://yoandrypa.github.io/guaraiba/api/#guaraiba.Controller)
+* [guaraiba.controllers.RestModelController](http://yoandrypa.github.io/guaraiba/api/#guaraiba.controllers.RestModelController)
 * [guaraiba.controllers.RestTableController](http://yoandrypa.github.io/guaraiba/api/#guaraiba.controllers.RestTableController)
 * [guaraiba.controllers.AuthController](http://yoandrypa.github.io/guaraiba/api/#guaraiba.controllers.AuthController)
 
