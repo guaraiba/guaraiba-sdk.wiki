@@ -33,5 +33,14 @@ This directory contain all [records](Class Record) classes that inherit from [gu
 
 ### Directory: `class/myapp/helpers`
 
-This directory contain all [helpers](Mixin Helpers) classes that inherit from [guaraiba.orm.Record](http://yoandrypa.github.io/guaraiba/api/#guaraiba.orm.Record).
+This directory contain all [helpers](Mixin Helpers) mixins class that implement the common helper methods to be include in some [controller](Class Controller) class.
+
+### Directory: `class/myapp/resource/public`
+
+This directory contain all static resources as images, CSS, HTML or others static files. This files are accessible with this URL `http://127.0.0.1:3000/public/path-to-file`.
+
+### Directories: `resource/myapp/layouts` and `resource/myapp/views`
+
+This directories contain all [layouts](Layouts) and [views](Views) templates grouped by controller.
+
 
