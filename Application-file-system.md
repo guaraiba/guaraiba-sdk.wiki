@@ -39,8 +39,10 @@ This directory contain all [helpers](Mixin Helpers) mixins class that implement 
 
 This directory contain all static resources as images, CSS, HTML or others static files. This files are accessible with this URL `http://127.0.0.1:3000/public/path-to-file`.
 
-### Directories: `resource/myapp/layouts` and `views`
+### Directories: `resource/myapp/layouts`
 
-This directories contain all [layouts](Layouts) and [views](Views) templates grouped by controller.
+This directories contain all [layouts](Layouts) templates grouped by controller.
 
+### Directories: `resource/myapp/views`
 
+This directories contain all [views](Views) templates grouped by controller.
