@@ -17,3 +17,18 @@ This file contain the [Router](Class Router) class that inherit from [guaraiba.R
 ### File: `class/myapp/schemas/Default.js`
 
 This file contain the [Default Database Schema](Class Database Schema) class that inherit from [guaraiba.orm.DBSchema](http://yoandrypa.github.io/guaraiba/api/#guaraiba.orm.DBSchema).
+
+### Directory: `class/myapp/controllers`
+
+This directory contain all [controllers](Class Controller) classes that inherit from one of following class: 
+
+* [guaraiba.Controller](http://yoandrypa.github.io/guaraiba/api/#guaraiba.Configuration)
+* [guaraiba.controllers.Controller](http://yoandrypa.github.io/guaraiba/api/#guaraiba.controllers.RestModelController)
+* [guaraiba.controllers.RestTableController](http://yoandrypa.github.io/guaraiba/api/#guaraiba.controllers.RestTableController)
+* [guaraiba.controllers.AuthController](http://yoandrypa.github.io/guaraiba/api/#guaraiba.controllers.AuthController)
+
+### Directory: `class/myapp/models`
+
+This directory contain all [records](Class Record) classes that inherit from [guaraiba.orm.Record](http://yoandrypa.github.io/guaraiba/api/#guaraiba.orm.Record).
+
+
