@@ -4,32 +4,32 @@ All application class are in **source/class** directory and under application na
 
 ### File: `class/myapp/Application.js`
 
-This file contains the [Application](Class Application) class that inherit from [guaraiba.Application](http://yoandrypa.github.io/guaraiba/api/#guaraiba.Application). Which is the entry point of the Web application and is directly related to instances of classes [Configuration](Class Configuration) and [Router](Class Router).
+This file contains the [Application](Class Application) class that inherit from [guaraiba.Application](http://yoandrypa.github.io/guaraiba/#guaraiba.Application). Which is the entry point of the Web application and is directly related to instances of classes [Configuration](Class Configuration) and [Router](Class Router).
 
 ### File: `class/myapp/Configuration.js`
 
-This file contain the [Configuration](Class Configuration) class that inherit from [guaraiba.Configuration](http://yoandrypa.github.io/guaraiba/api/#guaraiba.Configuration). In this class are set the application settings and are registered database schemas.
+This file contain the [Configuration](Class Configuration) class that inherit from [guaraiba.Configuration](http://yoandrypa.github.io/guaraiba/#guaraiba.Configuration). In this class are set the application settings and are registered database schemas.
 
 ### File: `class/myapp/Router.js`
 
-This file contain the [Router](Class Router) class that inherit from [guaraiba.Router](http://yoandrypa.github.io/guaraiba/api/#guaraiba.Router). In this class are connected a URL path with each controller action.
+This file contain the [Router](Class Router) class that inherit from [guaraiba.Router](http://yoandrypa.github.io/guaraiba/#guaraiba.Router). In this class are connected a URL path with each controller action.
 
 ### Directory: `class/myapp/schemas`
 
-This directory contain all [database schema](Class DBSchema) class that inherit from [guaraiba.orm.DBSchema](http://yoandrypa.github.io/guaraiba/api/#guaraiba.orm.DBSchema).
+This directory contain all [database schema](Class DBSchema) class that inherit from [guaraiba.orm.DBSchema](http://yoandrypa.github.io/guaraiba/#guaraiba.orm.DBSchema).
 
 ### Directory: `class/myapp/controllers`
 
 This directory contain all [controllers](Class Controller) classes that inherit from one of following class: 
 
-* [guaraiba.Controller](http://yoandrypa.github.io/guaraiba/api/#guaraiba.Controller)
-* [guaraiba.controllers.RestModelController](http://yoandrypa.github.io/guaraiba/api/#guaraiba.controllers.RestModelController)
-* [guaraiba.controllers.RestTableController](http://yoandrypa.github.io/guaraiba/api/#guaraiba.controllers.RestTableController)
-* [guaraiba.controllers.AuthController](http://yoandrypa.github.io/guaraiba/api/#guaraiba.controllers.AuthController)
+* [guaraiba.Controller](http://yoandrypa.github.io/guaraiba/#guaraiba.Controller)
+* [guaraiba.controllers.RestModelController](http://yoandrypa.github.io/guaraiba/#guaraiba.controllers.RestModelController)
+* [guaraiba.controllers.RestTableController](http://yoandrypa.github.io/guaraiba/#guaraiba.controllers.RestTableController)
+* [guaraiba.controllers.AuthController](http://yoandrypa.github.io/guaraiba/#guaraiba.controllers.AuthController)
 
 ### Directory: `class/myapp/models`
 
-This directory contain all [records](Class Record) classes that inherit from [guaraiba.orm.Record](http://yoandrypa.github.io/guaraiba/api/#guaraiba.orm.Record).
+This directory contain all [records](Class Record) classes that inherit from [guaraiba.orm.Record](http://yoandrypa.github.io/guaraiba/#guaraiba.orm.Record).
 
 ### Directory: `class/myapp/helpers`
 

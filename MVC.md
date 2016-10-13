@@ -76,7 +76,7 @@ qx.Class.define("myapp.models.People", {
 ```
 
 ### See also:
-* [API Controllers](http://yoandrypa.github.io/guaraiba/api/#guaraiba.Controller)
-* [API ORM](http://yoandrypa.github.io/guaraiba/api/#guaraiba.orm)
+* [API Controllers](http://yoandrypa.github.io/guaraiba/#guaraiba.Controller)
+* [API ORM](http://yoandrypa.github.io/guaraiba/#guaraiba.orm)
 * Template engines reference [ejs](http://ejs.co), [handlebars](http://handlebarsjs.com), [jade](http://jade-lang.com/reference) and [jasper report](https://en.wikipedia.org/wiki/JasperReports).
 * [Routes](Routes)
