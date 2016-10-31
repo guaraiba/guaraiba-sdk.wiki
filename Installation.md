@@ -3,8 +3,7 @@
 **Install modules from [GitHub](https://github.com).**
 
 ```shell
-npm install -g git+https://github.com/yoandrypa/guaraiba.git
-npm install -g git+https://github.com/qooxdoo/qooxdoo.git
+npm install -g yoandrypa/guaraiba
 npm install -g jake
 ```
 
