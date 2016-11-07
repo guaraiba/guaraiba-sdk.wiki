@@ -47,10 +47,10 @@ This directory contain all [layouts](Layouts) templates grouped by controller.
 
 This directory contain all [views](Views) templates grouped by controller.
 
-### Directory: `resource/data/fixtures`
+### Directory: `resource/myapp/data/fixtures`
 
 This directory contain all [fixtures](Fixtures) files for each [record](Class Record) class.
 
-### Directory: `resource/data/migrations`
+### Directory: `resource/myapp/data/migrations`
 
 This directory contain all [migrations](Migrations) files to create database schema.
