@@ -6,4 +6,4 @@
 * [Model-View-Controller](MVC)
 * [Routes](Routes)
 * [Database schemas](Database schemas)
-* [API Documentation](http://yoandrypa.github.io/guaraiba)
+* [API Documentation](https://guaraiba.github.io/guaraiba-sdk)

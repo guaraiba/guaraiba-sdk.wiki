@@ -1,4 +1,4 @@
-The routes are define in the singleton [class](http://manual.qooxdoo.org/current/pages/core/oo_introduction.html#classes) **Router** that [inherit](http://manual.qooxdoo.org/current/pages/core/oo_introduction.html#inheritance) from [guaraiba.routes.Router](http://yoandrypa.github.io/guaraiba/#guaraiba.routes.Router).
+The routes are define in the singleton [class](http://manual.qooxdoo.org/current/pages/core/oo_introduction.html#classes) **Router** that [inherit](http://manual.qooxdoo.org/current/pages/core/oo_introduction.html#inheritance) from [guaraiba.routes.Router](https://guaraiba.github.io/guaraiba-sdk/#guaraiba.routes.Router).
 
 Example:
 
@@ -29,4 +29,4 @@ qx.Class.define("myapp.test.Router", {
 
 ### See also:
 
-* [API Routes](http://yoandrypa.github.io/guaraiba/#guaraiba.routes).
+* [API Routes](https://guaraiba.github.io/guaraiba-sdk/#guaraiba.routes).
