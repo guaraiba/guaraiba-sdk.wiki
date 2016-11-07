@@ -1,10 +1,8 @@
 ### Install globally modules:
 
-**Install modules from [GitHub](https://github.com).**
-
 ```shell
-npm install -g yoandrypa/guaraiba
 npm install -g jake
+npm install -g guaraiba/guaraiba
 ```
 
 ### See also:
