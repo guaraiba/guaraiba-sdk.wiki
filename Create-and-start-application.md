@@ -14,8 +14,8 @@
     ```
 
 3.  The created application implements the data model on a SQLite database so you should install globally
-    **sqlite3** module or turn off databese default scheme, with removing in class **myApp.Configuration** the line
-    ``this.registerDBSchema (myApp.schemas.Default. getInstance ());``
+    **sqlite3** module or turn off database default scheme, with removing in class **myApp.Configuration** the line
+    ``this.registerDBSchema(myApp.schemas.Default.getInstance());``
 
     ```shell
     npm install -g sqlite3
