@@ -1,4 +1,4 @@
-This framework allows create web applications under the "**Model View Controller**" architectural pattern.
+This framework allows create web applications under the "**Model-View-Controller**" architectural pattern.
 
 ### Controllers:
 
