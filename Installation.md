@@ -1,5 +1,7 @@
 ### Install globally modules:
 
+##### Command to run Guaraiba application tasks:
+
 ```shell
 npm install -g jake
 ```
@@ -10,11 +12,11 @@ npm install -g jake
 npm install -g guaraiba 
 ```
 
-##### From [souffrce on GitHub]():
+##### From [source on GitHub](https://github.com/guaraiba/guaraiba):
 ```shell
 npm install -g guaraiba/guaraiba
 ```
 
 ### See also:
 
-* [Create and start application](Create and start application).
+* [Create and start application](Create-and-start-application).
