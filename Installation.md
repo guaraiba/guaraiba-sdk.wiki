@@ -2,6 +2,16 @@
 
 ```shell
 npm install -g jake
+```
+
+##### From [npm repository](https://www.npmjs.com/package/guaraiba):
+
+```shell
+npm install -g guaraiba 
+```
+
+##### From [souffrce on GitHub]():
+```shell
 npm install -g guaraiba/guaraiba
 ```
 
